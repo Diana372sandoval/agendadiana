@@ -1,0 +1,49 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(77, 116, 187);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    margin: 0;
+    }
+    
+    .card{
+    
+    background-color: transparent;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+   
+    width: 300px;
+    text-align: center;
+    border: 1px solid #c8e717;
+    border-radius: 10px;
+    }
+
+    input[type="text"]{
+    margin: 10px 0 ; 
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #c8e717;
+    border-radius: 10px;
+    width: 90%;
+    
+    }
+input[type="text"]:hover{
+    
+   background-color: #b5ebb9;
+   border: 2px solid #09f319;
+    
+    }
+    input[type="button"]{
+    margin: 10px 0 ; 
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #d5d80c;
+    background-color: #5db161;
+    border-radius: 10px;
+    font-size: 20px;
+    
+    }
